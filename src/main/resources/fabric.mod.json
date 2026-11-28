@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "instanttp",
+  "version": "${version}",
+  "name": "Instant TP",
+  "description": "Instant teleport commands for everyone. No requests, no accepting. /tpa <player>, /tpahere <player>, /tpall",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.instanttp.InstantTp"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
